@@ -77,6 +77,5 @@ print(critic.review(ArbitrationInput(response="...")))
 ## Test
 
 ```bash
-pytest              # offline, free
-pytest -m live -rs  # real models; API calls cost money; -rs shows skips
+python -m pytest tests/test_live.py -m live -rs  # live smoke tests: quick check
 ```
