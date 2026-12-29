@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-arbiter"
+version = "0.1.0"
+description = "Multi-model critique and arbitration of LLM outputs"
+requires-python = ">=3.11"
+dependencies = [
+    "instructor==1.18.0",
+    "openai==3.76.1",
+    "pydantic==2.14.4",
+    "python-dotenv==1.2.5",
+]
+
+[project.optional-dependencies]
+dev = ["httpx==0.29.0", "httpx2==2.18.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

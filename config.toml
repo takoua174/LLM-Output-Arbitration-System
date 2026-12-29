@@ -1,0 +1,15 @@
+
+# Models used by each critic.
+# All three providers use Sybil.
+
+[critics.accuracy]
+provider = "qwen"
+model = "Qwen/Qwen3-8B"
+
+[critics.logic]
+provider = "qwen"
+model = "Qwen/Qwen3-32B-FP8"
+
+[critics.completeness]
+provider = "deepseek"
+model = "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
